@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Moulishaa Dewangan — B.Tech CSE (AI) Developer" />
+  <img src="assets/hero-v2.svg" width="100%" alt="Moulishaa Dewangan — B.Tech CSE (AI) Developer" />
 </div>
 
 <p align="center">
