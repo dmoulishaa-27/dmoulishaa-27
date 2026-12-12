@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 435 178" width="435" height="178">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#190f32" />
+      <stop offset="100%" stop-color="#27184a" />
+    </linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bde0fe" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#4a2a6e" stop-opacity="0.5" />
+    </linearGradient>
+    <radialGradient id="orb2" cx="0.88" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="#bde0fe" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#bde0fe" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .glow { animation: g 4.5s ease-in-out infinite; }
+    @keyframes g { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+  </style>
+
+  <rect x="1.5" y="1.5" width="432" height="175" rx="18" fill="url(#bg2)" stroke="url(#b2)" stroke-width="1.5" />
+  <rect x="1.5" y="1.5" width="432" height="175" rx="18" fill="url(#orb2)" class="glow" />
+
+  <rect x="22" y="20" width="128" height="22" rx="11" fill="#bde0fe" fill-opacity="0.15" stroke="#bde0fe" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="34" cy="31" r="3.2" fill="#bde0fe" />
+  <text x="44" y="34.5" class="mono" font-size="10.5" font-weight="600" fill="#bde0fe">PRODUCTIVITY</text>
+  <text x="412" y="35" class="mono" font-size="11.5" fill="#bde0fe" text-anchor="end">LIVE ↗</text>
+
+  <text x="22" y="70" class="sans" font-size="20" font-weight="700" fill="#ffffff">StudentHub</text>
+  <text x="22" y="94" class="sans" font-size="12.5" fill="#d9c6ec">Interactive student task management system built for</text>
+  <text x="22" y="112" class="sans" font-size="12.5" fill="#d9c6ec">organizing coursework, deadlines &amp; daily study flows.</text>
+
+  <rect x="22" y="135" width="86" height="22" rx="7" fill="#2d1950" stroke="#4a2a6e" />
+  <text x="65" y="149.5" class="mono" font-size="10.5" fill="#bde0fe" text-anchor="middle">TypeScript</text>
+
+  <rect x="116" y="135" width="56" height="22" rx="7" fill="#2d1950" stroke="#4a2a6e" />
+  <text x="144" y="149.5" class="mono" font-size="10.5" fill="#ffc8dd" text-anchor="middle">CSS3</text>
+
+  <rect x="180" y="135" width="62" height="22" rx="7" fill="#2d1950" stroke="#4a2a6e" />
+  <text x="211" y="149.5" class="mono" font-size="10.5" fill="#cdb4db" text-anchor="middle">Vercel</text>
+
+  <text x="412" y="150" class="mono" font-size="10.5" fill="#a78bfa" text-anchor="end">studenthub-theta-six.vercel.app</text>
+</svg>

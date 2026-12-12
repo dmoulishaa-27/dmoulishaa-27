@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 198" width="900" height="198">
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#190f32" />
+      <stop offset="100%" stop-color="#2a164a" />
+    </linearGradient>
+    <linearGradient id="tBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8fb1" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#cdb4db" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#bde0fe" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="barPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff8fb1" />
+      <stop offset="100%" stop-color="#ffc8dd" />
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bde0fe" />
+      <stop offset="100%" stop-color="#a2d2ff" />
+    </linearGradient>
+    <linearGradient id="barLav" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cdb4db" />
+      <stop offset="100%" stop-color="#ff8fb1" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.6s ease-out both; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+
+  <!-- Left Panel: Languages -->
+  <rect x="1" y="2" width="490" height="194" rx="18" fill="url(#tBg)" stroke="url(#tBorder)" stroke-width="1.5" />
+  <text x="22" y="29" class="mono" font-size="11.5" font-weight="600" fill="#ff8fb1" letter-spacing="0.8">✦ LANGUAGES &amp; STACK</text>
+  <line x1="22" y1="40" x2="469" y2="40" stroke="#4a2a6e" stroke-width="1" opacity="0.7" />
+
+  <!-- Row 1: JS -->
+  <text x="22" y="65" class="sans" font-size="12.5" font-weight="600" fill="#ffffff">JavaScript</text>
+  <rect x="132" y="55" width="215" height="9" rx="4.5" fill="#2e1952" />
+  <rect x="132" y="55" width="194" height="9" rx="4.5" fill="url(#barPink)" class="grow" />
+  <text x="469" y="65" class="mono" font-size="10.5" fill="#ffc8dd" text-anchor="end">AptiLearn AI</text>
+
+  <!-- Row 2: TS -->
+  <text x="22" y="94" class="sans" font-size="12.5" font-weight="600" fill="#ffffff">TypeScript</text>
+  <rect x="132" y="84" width="215" height="9" rx="4.5" fill="#2e1952" />
+  <rect x="132" y="84" width="176" height="9" rx="4.5" fill="url(#barBlue)" class="grow" style="animation-delay:0.15s;" />
+  <text x="469" y="94" class="mono" font-size="10.5" fill="#bde0fe" text-anchor="end">StudentHub</text>
+
+  <!-- Row 3: Python -->
+  <text x="22" y="123" class="sans" font-size="12.5" font-weight="600" fill="#ffffff">Python</text>
+  <rect x="132" y="113" width="215" height="9" rx="4.5" fill="#2e1952" />
+  <rect x="132" y="113" width="155" height="9" rx="4.5" fill="url(#barLav)" class="grow" style="animation-delay:0.3s;" />
+  <text x="469" y="123" class="mono" font-size="10.5" fill="#cdb4db" text-anchor="end">AI &amp; Logic</text>
+
+  <!-- Row 4: Java -->
+  <text x="22" y="152" class="sans" font-size="12.5" font-weight="600" fill="#ffffff">Java</text>
+  <rect x="132" y="142" width="215" height="9" rx="4.5" fill="#2e1952" />
+  <rect x="132" y="142" width="146" height="9" rx="4.5" fill="url(#barBlue)" class="grow" style="animation-delay:0.45s;" />
+  <text x="469" y="152" class="mono" font-size="10.5" fill="#a2d2ff" text-anchor="end">DSA &amp; OOP</text>
+
+  <!-- Row 5: HTML/CSS -->
+  <text x="22" y="181" class="sans" font-size="12.5" font-weight="600" fill="#ffffff">HTML5 / CSS3</text>
+  <rect x="132" y="171" width="215" height="9" rx="4.5" fill="#2e1952" />
+  <rect x="132" y="171" width="204" height="9" rx="4.5" fill="url(#barPink)" class="grow" style="animation-delay:0.6s;" />
+  <text x="469" y="181" class="mono" font-size="10.5" fill="#ffc8dd" text-anchor="end">UI &amp; Portfolio</text>
+
+  <!-- Right Panel: Tools & Platforms -->
+  <rect x="508" y="2" width="391" height="194" rx="18" fill="url(#tBg)" stroke="url(#tBorder)" stroke-width="1.5" />
+  <text x="528" y="29" class="mono" font-size="11.5" font-weight="600" fill="#bde0fe" letter-spacing="0.8">✦ TOOLCHAIN &amp; WORKFLOW</text>
+  <line x1="528" y1="40" x2="879" y2="40" stroke="#4a2a6e" stroke-width="1" opacity="0.7" />
+
+  <!-- Row 1 of Tool Pills -->
+  <rect x="528" y="54" width="108" height="28" rx="9" fill="#2b174a" stroke="#ff8fb1" stroke-opacity="0.35" />
+  <text x="582" y="72" class="mono" font-size="11.5" fill="#ffc8dd" text-anchor="middle">Git</text>
+
+  <rect x="646" y="54" width="108" height="28" rx="9" fill="#2b174a" stroke="#cdb4db" stroke-opacity="0.35" />
+  <text x="700" y="72" class="mono" font-size="11.5" fill="#e6d4f5" text-anchor="middle">GitHub</text>
+
+  <rect x="764" y="54" width="114" height="28" rx="9" fill="#2b174a" stroke="#bde0fe" stroke-opacity="0.35" />
+  <text x="821" y="72" class="mono" font-size="11.5" fill="#bde0fe" text-anchor="middle">Vercel</text>
+
+  <!-- Row 2 of Tool Pills -->
+  <rect x="528" y="90" width="128" height="28" rx="9" fill="#2b174a" stroke="#bde0fe" stroke-opacity="0.35" />
+  <text x="592" y="108" class="mono" font-size="11.5" fill="#a2d2ff" text-anchor="middle">GitHub Pages</text>
+
+  <rect x="666" y="90" width="98" height="28" rx="9" fill="#2b174a" stroke="#ffc8dd" stroke-opacity="0.35" />
+  <text x="715" y="108" class="mono" font-size="11.5" fill="#ffc8dd" text-anchor="middle">Linux</text>
+
+  <rect x="774" y="90" width="104" height="28" rx="9" fill="#2b174a" stroke="#cdb4db" stroke-opacity="0.35" />
+  <text x="826" y="108" class="mono" font-size="11.5" fill="#cdb4db" text-anchor="middle">VS Code</text>
+
+  <!-- Currently Exploring Strip -->
+  <rect x="528" y="132" width="350" height="50" rx="11" fill="#241342" stroke="#4a2a6e" />
+  <text x="544" y="152" class="mono" font-size="10.5" fill="#ff8fb1">NEXT UP →</text>
+  <text x="615" y="152" class="sans" font-size="12" font-weight="600" fill="#ffffff">React · AI Agents · System Design</text>
+  <text x="544" y="170" class="sans" font-size="11" fill="#cdb4db">Turning hackathon ideas into clean, fast web products.</text>
+</svg>
