@@ -21,6 +21,14 @@
 
 ---
 
+### Achievements
+
+- **6+ Hackathons & Ideathons:** Built rapid AI and civic-tech prototypes including *ClassWatch AI*, *TrustFirst AI*, and *ShailDrishti*.
+- **Hacktoberfest 2026:** Active open-source participant contributing to public repositories.
+- **3 Live Deployments:** Shipped *AptiLearn AI*, *StudentHub*, and *Personal Portfolio* on Vercel and GitHub Pages.
+
+---
+
 ### Featured Projects
 
 <p align="center">
